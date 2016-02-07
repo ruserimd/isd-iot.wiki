@@ -9,7 +9,7 @@
 
 &ensp;&ensp;&ensp;&ensp;We connect our Arduino with the PIR Motion Sensor as follows:
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;![Fig. 1 Motion detection with a PIR Motion sensor (HC-SR501) and an Arduino](http://funkyimg.com/i/27ycC.jpg)
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;![Fig. 1 Motion detection with a PIR Motion sensor (HC-SR501) and an Arduino](http://funkyimg.com/i/27ycC.jpg)
 
 ### Reference 
 * http://arduinobasics.blogspot.md/2013/12/pir-sensor-part-2.html
