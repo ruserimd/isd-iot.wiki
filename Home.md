@@ -6,4 +6,4 @@ Welcome to the isd-iot wiki!
 
 * [Arduino Power Consumption Investigation](https://github.com/ruserimd/isd-iot/wiki/Arduino-Power-Consumption-Investigation)
 
-[Arduino Ethernet Communication via UDP](https://github.com/ruserimd/isd-iot/wiki/Arduino-Ethernet-Communication-via-UDP)
+* [Arduino Ethernet Communication via UDP](https://github.com/ruserimd/isd-iot/wiki/Arduino-Ethernet-Communication-via-UDP)
